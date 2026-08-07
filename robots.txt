@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog-ng71sr.kujang138btc.space/sitemap.xml
